@@ -1,0 +1,10 @@
+pdfplumber
+python-docx
+docx2pdf
+pydantic
+python-dotenv
+openai
+streamlit
+fastapi
+uvicorn
+python-multipart

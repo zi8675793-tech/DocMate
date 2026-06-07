@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# VS Code local workspace settings
+.vscode/
+
+# Legacy/local UI config
+.streamlit/
+
+# Runtime files
+uploads/*
+outputs/*
+logs/*
+frontend/uploads/
+*.log
+
+# Keep runtime directories if placeholder files are added later
+!uploads/.gitkeep
+!outputs/.gitkeep
+!logs/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test and tooling cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
